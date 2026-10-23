@@ -203,7 +203,7 @@ const siteConfig = {
     {
       name: "dadafunk",
       logo: "/dadafunklogo.jpg",
-      url: "https://dadafunk.com/",
+      url: "https://dadafunk.com/?ref=JEFFGOLFING",
       logoHeight: 40,
     }, // partner5
   ] as Partner[],

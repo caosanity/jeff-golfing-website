@@ -3,9 +3,10 @@ import ProfilePhoto from "@/components/ProfilePhoto";
 import {
   InstagramIcon,
   TikTokIcon,
-  SparkleIcon,
+  BriefcaseIcon,
   MailIcon,
   ShoppingBagIcon,
+  GloveIcon,
 } from "@/components/Icons";
 import siteConfig from "@/config/site.config";
 
@@ -20,6 +21,20 @@ const links = [
     external: true,
   },
   {
+    icon: GloveIcon,
+    title: "Get 15% off Dadafunk gloves",
+    subtitle: "Use code JEFFGOLFING at checkout",
+    href: "https://dadafunk.com/?ref=JEFFGOLFING",
+    external: true,
+  },
+  {
+    icon: BriefcaseIcon,
+    title: "Media kit",
+    subtitle: "Stats, audience, and featured work",
+    href: "/media-kit",
+    external: false,
+  },
+  {
     icon: TikTokIcon,
     title: "TikTok",
     subtitle: profile.tiktokHandle,
@@ -32,13 +47,6 @@ const links = [
     subtitle: profile.instagramHandle,
     href: profile.instagramUrl,
     external: true,
-  },
-  {
-    icon: SparkleIcon,
-    title: "Media kit",
-    subtitle: "Stats, audience, and featured work",
-    href: "/media-kit",
-    external: false,
   },
   {
     icon: MailIcon,
@@ -70,7 +78,7 @@ export default function LinksPage() {
             const content = (
               <div className="group glass flex items-center gap-4 w-full rounded-2xl shadow-[0_8px_24px_-12px_rgba(17,17,17,0.18)] hover:shadow-[0_16px_36px_-12px_rgba(47,158,90,0.45)] hover:border-green/45 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 px-4 py-3 min-h-[64px]">
                 <span className="flex-shrink-0 w-11 h-11 rounded-xl bg-gradient-to-br from-green to-mint shadow-[0_4px_14px_-4px_rgba(47,158,90,0.6)] flex items-center justify-center transition-transform duration-200 group-hover:scale-110 group-hover:rotate-3">
-                  <Icon className="w-5 h-5 text-white" />
+                  <Icon className="w-7 h-7 text-white" />
                 </span>
                 <span className="flex flex-col text-left min-w-0">
                   <span className="font-bold text-ink text-base truncate">

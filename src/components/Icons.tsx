@@ -164,3 +164,56 @@ export function ShoppingBagIcon({ className = "" }: { className?: string }) {
     </svg>
   );
 }
+
+export function GloveIcon({ className = "" }: { className?: string }) {
+  return (
+    <svg
+      viewBox="3.5 4 17.5 17.5"
+      fill="none"
+      className={className}
+      aria-hidden="true"
+    >
+      <path
+        d="M8 17.5V7.6a1.25 1.25 0 0 1 2.5 0V6.1a1.25 1.25 0 0 1 2.5 0v.6a1.25 1.25 0 0 1 2.5 0V8.4a1.25 1.25 0 0 1 2.5 0V14c0 2-1 3.5-2 3.5"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M8 14.5L5.6 11.9a1.3 1.3 0 0 1 1.9-1.8L8 10.7"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M10.5 7.6V11M13 6.7V11M15.5 8.4V11"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+      />
+      <rect x="7.5" y="17.5" width="9" height="3.5" rx="1" stroke="currentColor" strokeWidth="1.5" />
+    </svg>
+  );
+}
+
+export function BriefcaseIcon({ className = "" }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      className={className}
+      aria-hidden="true"
+    >
+      <rect x="3" y="7" width="18" height="13" rx="2.5" stroke="currentColor" strokeWidth="1.8" />
+      <path
+        d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinejoin="round"
+      />
+      <path d="M3 12.5h18" stroke="currentColor" strokeWidth="1.8" />
+    </svg>
+  );
+}
