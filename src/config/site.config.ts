@@ -119,9 +119,9 @@ const siteConfig = {
   instagram: {
     // Small text shown beside the Instagram handle
     note: "Account Created: August 2026",
-    followers: "220",
-    totalViews: "155K",
-    interactions: "6.3K",
+    followers: "345",
+    totalViews: "244K",
+    interactions: "12.3K",
   },
 
   // --------------------------------------------------------------------------
@@ -130,10 +130,10 @@ const siteConfig = {
   tiktok: {
     // Small text shown beside the TikTok handle
     note: "Account Created: January 2026",
-    followers: "1,220",
-    totalViews: "2.7M",
-    totalLikes: "115K",
-    totalShares: "25.4K",
+    followers: "1,276",
+    totalViews: "2.8M",
+    totalLikes: "118K",
+    totalShares: "26.1K",
   },
 
   // --------------------------------------------------------------------------
