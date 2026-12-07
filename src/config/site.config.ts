@@ -131,9 +131,9 @@ const siteConfig = {
     // Small text shown beside the TikTok handle
     note: "Account Created: January 2026",
     followers: "1,356",
-    totalViews: "2.8M",
-    totalLikes: "118K",
-    totalShares: "26.1K",
+    totalViews: "3.1M",
+    totalLikes: "123K",
+    totalShares: "26.8K",
   },
 
   // --------------------------------------------------------------------------
