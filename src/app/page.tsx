@@ -22,7 +22,7 @@ const links = [
   },
   {
     icon: GloveIcon,
-    title: "Get 15% off Dadafunk gloves",
+    title: "Get 20% off Dadafunk gloves",
     subtitle: "Use code JEFFGOLFING at checkout",
     href: "https://dadafunk.com/?ref=JEFFGOLFING",
     external: true,
