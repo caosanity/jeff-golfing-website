@@ -6,11 +6,18 @@ import {
   BriefcaseIcon,
   MailIcon,
   ShoppingBagIcon,
-  GloveIcon,
 } from "@/components/Icons";
 import siteConfig from "@/config/site.config";
 
 const { profile } = siteConfig;
+
+// Featured promo shown as a large photo card above the regular links
+const featured = {
+  image: "/dadafunkglove.jpg",
+  title: "dadafunk | JEFFGOLFING for 20% off",
+  subtitle: "Premium golf gloves · Use code at checkout",
+  href: "https://dadafunk.com/?ref=JEFFGOLFING",
+};
 
 const links = [
   {
@@ -18,13 +25,6 @@ const links = [
     title: "Tokyo Golf Shopping Guide",
     subtitle: "Digital guide · Buy on Etsy",
     href: "https://www.etsy.com/ca/listing/4592899691/tokyo-golf-shopping-guide-four-golf",
-    external: true,
-  },
-  {
-    icon: GloveIcon,
-    title: "Get 20% off Dadafunk gloves",
-    subtitle: "Use code JEFFGOLFING at checkout",
-    href: "https://dadafunk.com/?ref=JEFFGOLFING",
     external: true,
   },
   {
@@ -74,6 +74,29 @@ export default function LinksPage() {
         </div>
 
         <div className="mt-8 w-full flex flex-col gap-3">
+          <a
+            href={featured.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block w-full animate-fade-in-up"
+            style={{ animationDelay: "120ms" }}
+          >
+            <div className="group glass w-full rounded-2xl shadow-[0_8px_24px_-12px_rgba(17,17,17,0.18)] hover:shadow-[0_16px_36px_-12px_rgba(47,158,90,0.45)] hover:border-green/45 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 p-3">
+              <div className="overflow-hidden rounded-xl aspect-[5/3]">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={featured.image}
+                  alt="dadafunk golf glove"
+                  className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                />
+              </div>
+              <div className="pt-3 pb-1 px-1 text-center">
+                <p className="font-bold text-ink text-base">{featured.title}</p>
+                <p className="mt-0.5 text-sm text-muted">{featured.subtitle}</p>
+              </div>
+            </div>
+          </a>
+
           {links.map(({ icon: Icon, title, subtitle, href, external }, i) => {
             const content = (
               <div className="group glass flex items-center gap-4 w-full rounded-2xl shadow-[0_8px_24px_-12px_rgba(17,17,17,0.18)] hover:shadow-[0_16px_36px_-12px_rgba(47,158,90,0.45)] hover:border-green/45 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 px-4 py-3 min-h-[64px]">
@@ -92,7 +115,7 @@ export default function LinksPage() {
             );
 
             const style = {
-              animationDelay: `${120 + i * 70}ms`,
+              animationDelay: `${190 + i * 70}ms`,
             };
 
             if (external) {
